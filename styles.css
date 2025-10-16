@@ -1,0 +1,204 @@
+@font-face {
+    font-family: 'Norse-Bold'; /* Choose a name for your font */
+    src: url('Norse-Bold.otf') format('opentype'); /* Adjust the path and filename */
+}
+
+body {
+    display:flex;
+    flex-direction: row;
+    width: 100vw;
+    height: 100vh;
+}
+
+aside {
+    flex: 1;
+    background-image: url("/leaf-closeup.jpg");
+    background-size: 120% auto;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+    position: relative;
+}
+
+aside header {
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    top: 20%;
+    height: 15%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.45);
+    justify-content: center;
+    align-items: center;
+}
+
+img {
+    height: 90%;
+}
+
+aside h1 {
+    font-family: "Norse-Bold";
+    color: #F2F2F2;
+    font-size: 5rem;
+    position: relative;
+    top: 0.5rem;
+}
+
+aside footer {
+    position: absolute;
+    top: 95%;
+    font-size: 0.7rem;
+    width: 100%;
+    color: #EFEFEF;
+    opacity: 0.75;
+    text-align: center;
+    font-family: "Arial", "sans-serif";
+}
+
+aside footer a {
+    color: #EFEFEF;
+    opacity: 0.85;
+    font-family: "Arial", "sans-serif";
+}
+
+
+main {
+    flex: 1.5;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100vh;
+}
+
+main header {
+    flex-grow: 1;
+    flex-shrink: 0;
+    flex-basis: 0;
+    background-color: #F5F5F5;
+    padding-left: 40px;
+    padding-right: 220px;
+}
+
+main header h2 {
+    transform: translateY(115px);
+    color: #333333;
+    font-family: "Arial", "sans-serif";
+    font-size: 1.25rem;
+}
+
+span {
+    font-style: italic;
+}
+
+main section {
+    flex-grow: 0.85;
+    flex-shrink: 0;
+    flex-basis: 0;
+    position: relative;
+    padding-left: 40px;
+}
+
+main section h2 {
+    color: #4D4D4D;
+    font-family: "Arial", "sans-serif";
+    font-size: 1.25rem;
+}
+
+form,
+fieldset {
+    margin: 0;
+    padding: 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-row {
+    display: flex;
+}
+
+.form-field-group {
+    display: flex;
+    flex-direction: column;
+}
+
+fieldset {
+    border: none;
+    display: flex;
+    gap: 60px;
+}
+
+form label {
+    font-family: "arial", "sans-serif";
+    font-size: 0.6rem;
+    filter: blur(0.4px);
+    letter-spacing: 0.1rem;
+}
+
+form input {
+    width: 200px;
+    border: 1px solid #E5E7EB;
+    height: 20px;
+    border-radius: 3px;
+}
+
+form input:focus {
+    border: 0.3px solid rgba(95, 158, 160, 0.1); 
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.4);
+}
+
+input[type=password]:invalid {
+    border: 1px solid #C00000;
+}
+
+main section::after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    height: 5px;
+    background: rgba(176, 173, 173, 0.5);
+    filter: blur(1px);
+    transform: translateY(3px);
+}
+
+main footer {
+    flex-grow: 1;
+    flex-shrink: 0;
+    flex-basis: 0;
+    background-color: #F5F5F5;
+    padding-top: 30px;
+    padding-left: 40px;
+}
+
+main button {
+    width: 22%;
+    height: 15%;
+    border-radius: 6px;
+    border: none;
+    background-color: #596D48;
+    color: #FAFAFA;
+    filter: blur(0.4px);
+    font-size: 0.9rem;
+    font-weight: 150;
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.4);
+}
+
+main h3 {
+    color: #333333;
+    font-family: "Arial", "sans-serif";
+    font-size: 0.9rem;
+    margin-top: 25px;
+}
+
+main footer a {
+    text-decoration: none;
+    color: #596D48;
+}
